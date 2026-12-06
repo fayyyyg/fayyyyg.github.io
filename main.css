@@ -151,7 +151,7 @@ section {
   figure {
     scroll-timeline: --fade y;
     scroll-timeline: --fade vertical;
-    animation: scrollYfade 1ms linear;
+    animation: scrollYfade 1ms linear both;
     animation-timeline: view(y);
     box-sizing: border-box;
     height: max-content;
